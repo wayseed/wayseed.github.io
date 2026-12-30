@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hello, world. Welcome to Wayseed’s first site on GitHub Pages.">
+  <title>Wayseed — Hello, world.</title>
+  <link rel="icon" href="sprout.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="sprout.svg" width="38" height="38" alt="">
+      Wayseed
+    </div>
+    <button type="button" aria-label="Night mode" aria-pressed="false" hidden>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path class="moon" d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/>
+        <g class="sun">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/>
+        </g>
+      </svg>
+    </button>
+  </header>
+  <main>
+    <h1>Hello, world<span>.</span></h1>
+    <p>Welcome to Wayseed’s first site on GitHub Pages.</p>
+    <a href="https://github.com/wayseed/wayseed.github.io">
+      View on GitHub
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor"
+           stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 14 14 4M4 4h10v10"/>
+      </svg>
+    </a>
+  </main>
+  <div class="landscape" aria-hidden="true"></div>
+  <script>
+    const toggle = document.querySelector('button');
+    function setNight(night) {
+      document.body.classList.toggle('night', night);
+      toggle.setAttribute('aria-pressed', String(night));
+    }
+    setNight(window.matchMedia('(prefers-color-scheme: dark)').matches);
+    toggle.addEventListener('click', () => setNight(!document.body.classList.contains('night')));
+    toggle.hidden = false;
+  </script>
+</body>
+</html>

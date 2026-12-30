@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="night" viewBox="0 0 1600 620" preserveAspectRatio="none">
+  <style>
+    svg {
+      --cloud: #fffdf1; --rock: #a3c6b7; --light: #cadec6;
+      --far: #72a799; --mid: #4f8a7a; --fir: #306957; --shade: #183f39;
+      --field: #d7d977; --grass: #a6bd5d; --bank: #68984e; --leaf: #386e46;
+      --path: #ffdda0; --roof: #c94d29; --wall: #fff2c9; --window: #3f493e;
+    }
+    svg:target {
+      --cloud: #b2adca; --rock: #556587; --light: #74799a;
+      --far: #394f70; --mid: #263c57; --fir: #172f49; --shade: #091b2c;
+      --field: #61808a; --grass: #406877; --bank: #224156; --leaf: #102e40;
+      --path: #9f9c9f; --roof: #743945; --wall: #ac8891; --window: #ffdc80;
+    }
+    .stars, :target .birds { display: none; }
+    :target .stars { display: inline; }
+    :target .clouds { opacity: .22; }
+    @media (max-aspect-ratio: 12/5) {
+      .birds { transform: translate(-185px, 48px); }
+    }
+  </style>
+  <defs>
+    <g id="pine">
+      <path d="M-3 0l2-125h2L4 0z"/>
+      <path d="M0-143l-11 35 6-3-15 29 10-4-18 32 14-5-23 36 19-5-4 5L0-29l26 6-5-6 16 5-22-34 12 4-17-32 9 3-14-27 6 2z"/>
+    </g>
+    <g id="wood">
+      <use href="#pine" transform="scale(.56 .71)"/>
+      <use href="#pine" transform="translate(25 0) scale(.41 .53)"/>
+      <use href="#pine" transform="translate(51 0) scale(.48 .84)"/>
+      <use href="#pine" transform="translate(68 0) scale(.38 .63)"/>
+      <use href="#pine" transform="translate(99 0) scale(.58 1)"/>
+      <use href="#pine" transform="translate(129 0) scale(.55 .77)"/>
+      <use href="#pine" transform="translate(166 0) scale(.67 .95)"/>
+      <use href="#pine" transform="translate(190 0) scale(.45 .66)"/>
+    </g>
+    <path id="bird" d="M-23-7Q-9-8 0 1 9-9 23-8 9-5 0 7-10-5-23-7"/>
+    <path id="tuft" d="M0 0q-4-19-18-25 14 0 20 15-1-15 5-28L8-9q6-13 17-13Q13-13 12 0Z"/>
+    <g id="bloom">
+      <path d="M0 4Q-7-14-5-32M-3-8q-11-4-13-13 12 4 13 13M-4-16Q0-26 8-25q-4 9-12 9" fill="currentColor" stroke="currentColor" stroke-width="2"/>
+      <path d="M-5-36q5-11 6 0 12-2 2 5 5 10-5 3-10 8-6-3-13-7 3-5"/>
+      <circle cx="-3" cy="-33" r="3" fill="#eaaa40"/>
+    </g>
+    <linearGradient id="fade" x2="0" y2="1">
+      <stop stop-color="var(--field)"/>
+      <stop offset="1" stop-color="var(--grass)"/>
+    </linearGradient>
+  </defs>
+
+  <g class="clouds" fill="var(--cloud)" opacity=".9">
+    <path d="M-20 87Q34 77 79 79q15-13 43-12 52-50 105-8 28-8 56 14l135 14z"/>
+    <path d="M1152 135q69-13 111-13 31-38 73-28 61-72 142-6 56-6 80 24l83 11v13z"/>
+    <path d="M220 163q70-12 110-9 41-28 97 1l88 8z"/>
+  </g>
+  <g class="stars" fill="#fffce2">
+    <circle cx="260" cy="23" r="2"/><circle cx="679" cy="170" r="2"/>
+    <circle cx="900" cy="157" r="2"/><circle cx="1070" cy="50" r="2"/>
+    <circle cx="1180" cy="109" r="2"/><circle cx="1410" cy="35" r="2"/>
+    <path d="m598 85 2 8 8 2-8 2-2 8-2-8-8-2 8-2zm412 38 2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/>
+  </g>
+  <g class="birds" fill="var(--shade)">
+    <use href="#bird" transform="translate(1120 130) rotate(12) scale(.8)"/>
+    <use href="#bird" transform="translate(1173 92) rotate(-12)"/>
+    <use href="#bird" transform="translate(1240 115) rotate(-6) scale(.57)"/>
+  </g>
+
+  <!-- Successive ridges and a line of trees at the edge of the meadow. -->
+  <path fill="var(--rock)" d="M0 141l121 42 91-70 43 26 15-2 91 71 53 15 82-48 111 75 41-4 84 43 101-30 38-26 36 7 61-40 35 8 52-38 120 27 82-44 45 16 119-88 85 54 94-39v350H0Z"/>
+  <path fill="var(--light)" d="m212 113 43 26 15-2 91 71-85-43 5 12-51-32-38 20zm1209-32-24 41-15-4-40 38 32-10-41 53-81-43 50 13zm-366 89-11 22-31 26 42-16 23 7 41-21z"/>
+  <path fill="var(--far)" d="M0 194Q96 168 170 197t147 24q69-23 123 6l130 57q65-34 127-6l100 31q93-62 147-52t103-2q99-47 202-29 46-39 131-50t220-17v290H0Z"/>
+  <path fill="var(--mid)" d="M0 204Q134 185 268 258q77-15 168 21t176 27l154 31q245-66 343-51 78-56 144-42 158-67 347-54v290H0Z"/>
+  <g fill="var(--fir)">
+    <use href="#wood" transform="translate(198 370) scale(1.25 .71)"/>
+    <use href="#wood" transform="translate(436 387) scale(.83 .63)"/>
+    <use href="#wood" transform="translate(591 382) scale(.55 .4)"/>
+    <use href="#wood" transform="translate(696 379) scale(.42 .32)"/>
+    <use href="#wood" transform="translate(963 370) scale(.68 .51)"/>
+    <use href="#wood" transform="translate(1085 366) scale(1 .83)"/>
+    <use href="#wood" transform="translate(1270 336) scale(1.5 1)"/>
+    <path d="M0 203Q330 276 602 339T976 353q365-109 624-119v248H0Z"/>
+  </g>
+  <path fill="var(--grass)" d="M0 314Q222 275 495 353T962 367q337-104 638-38v291H0Z"/>
+  <path fill="url(#fade)" d="M0 412Q363 307 712 368q97 14 204-2 358-72 684 64v190H0Z"/>
+
+  <!-- Hillside cottage. -->
+  <g transform="translate(935 365)">
+    <use href="#pine" fill="var(--shade)" transform="translate(73 0) scale(.6 .76)"/>
+    <use href="#pine" fill="var(--fir)" transform="translate(108 4) scale(.57 .58)"/>
+    <ellipse fill="var(--grass)" cx="30" cy="0" rx="105" ry="5"/>
+    <path fill="var(--wall)" d="M-44 0v-34l26-24 22 25V0z"/>
+    <path fill="var(--path)" d="M4 0v-33h47V0z"/>
+    <path fill="var(--shade)" d="M21-40v-27h10v27zM-50-32l32-30L10-32v5l-28-26-32 26z"/>
+    <path fill="var(--roof)" d="M-18-62h49l28 30H10z"/>
+    <path fill="var(--window)" d="M-26 0v-23h14V0zm42-24h10v12H16zm17 0h10v12H33z"/>
+    <circle cx="-19" cy="-36" r="4" fill="var(--window)"/>
+  </g>
+
+  <path fill="var(--grass)" d="M0 334Q334 323 777 483l511 137H0Zm1600 31q-289-47-719 87l230 42 489 43z"/>
+  <path fill="var(--path)" d="M910 364c-21 15-163 12-153 34 10 23 221 11 194 41C913 481 433 447 526 620h341C561 474 987 505 1011 441c16-43-223-29-233-46-8-12 126-15 144-31Z"/>
+  <path fill="var(--bank)" d="M0 342q335 20 483 137t84 141H0Zm1600 42q-242-44-537 71T804 620h796Z"/>
+  <g fill="var(--leaf)">
+    <use href="#pine" transform="translate(364 427) scale(1.1 1.3)"/>
+    <use href="#pine" transform="translate(300 420) scale(.8 1)"/>
+    <use href="#pine" transform="translate(1247 436) scale(1.2 1.6)"/>
+    <use href="#pine" transform="translate(1177 443) scale(.85 1.1)"/>
+    <path d="M0 366Q392 362 659 620H0Zm1600 6q-173-9-314 43T927 620h673Z"/>
+  </g>
+  <g fill="var(--shade)">
+    <use href="#pine" transform="translate(8 493) scale(2.9 3.4)"/>
+    <use href="#pine" transform="translate(114 498) scale(2.25 2.8)"/>
+    <use href="#pine" transform="translate(216 492) scale(1.7 2.14)"/>
+    <use href="#pine" transform="translate(1310 490) scale(1.3 1.55)"/>
+    <use href="#pine" transform="translate(1403 478) scale(2 2.34)"/>
+    <use href="#pine" transform="translate(1531 480) scale(2.85 3.16)"/>
+    <path d="M0 415Q214 392 560 620H0Zm1600-9q-292 26-510 214h510Z"/>
+  </g>
+  <g fill="var(--grass)">
+    <use href="#tuft" transform="translate(394 561)"/>
+    <use href="#tuft" transform="translate(465 550) scale(.7)"/>
+    <use href="#tuft" transform="translate(1085 569) scale(.8)"/>
+    <use href="#tuft" transform="translate(1218 572) scale(1.1)"/>
+    <use href="#tuft" transform="translate(975 519) scale(.56)"/>
+    <use href="#tuft" transform="translate(687 446) scale(.44)"/>
+  </g>
+  <g color="var(--bank)" fill="var(--wall)">
+    <use href="#bloom" transform="translate(277 536) rotate(-12) scale(1.4)"/>
+    <use href="#bloom" transform="translate(314 558) rotate(20)"/>
+    <use href="#bloom" transform="translate(413 604) scale(1.6)"/>
+    <use href="#bloom" transform="translate(512 580) rotate(17) scale(.84)"/>
+    <use href="#bloom" transform="translate(1023 568) rotate(-12) scale(.9)"/>
+    <use href="#bloom" transform="translate(1120 591) rotate(16) scale(1.2)"/>
+    <use href="#bloom" transform="translate(1160 557) scale(.96)"/>
+    <use href="#bloom" transform="translate(1290 522) rotate(12) scale(1.1)"/>
+    <use href="#bloom" transform="translate(1356 540) rotate(-13) scale(1.52)"/>
+  </g>
+</svg>
